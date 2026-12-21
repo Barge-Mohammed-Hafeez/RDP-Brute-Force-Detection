@@ -10,14 +10,14 @@ This project demonstrates an end-to-end Security Operations Center (SOC) lab env
 | Component | Role | Details |
 |---|---|---|
 | Kali Linux | Attacker / SIEM | Splunk Enterprise (Indexer + Search Head) and Hydra for RDP brute-force simulation. |
-| Windows 10 | Victim | Sysmon for endpoint monitoring and Splunk Universal Forwarder for log collection and forwarding. |
-| Network | Isolated Environment | VirtualBox Host-Only Network (`192.168.56.0/24`) for secure communication between virtual machines. |
+| Windows 11 | Victim | Sysmon for endpoint monitoring and Splunk Universal Forwarder for log collection and forwarding. |
+| Network | Isolated Environment | VMWare Host-Only Network (`192.168.56.0/24`) for secure communication between virtual machines. |
 
 
 **Data Pipeline:**
 
 ```text
-Windows 10(Security, System & Sysmon Event Logs)
+Windows 11(Security, System & Sysmon Event Logs)
         │
         │  Splunk Universal Forwarder
         │  (Log Collection & Forwarding)
