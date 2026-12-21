@@ -121,3 +121,9 @@ The simulated attack scenario maps to the following MITRE ATT&CK techniques:
 - **Security Dashboard Development:** Created Splunk dashboards to visualize authentication events and monitor potential brute-force activity.
 - **Incident Documentation:** Documented attack simulation, detection logic, investigation findings, and results.
 
+
+## Next Steps
+
+- **Implement Alerting:** Configure scheduled searches and alert actions to notify analysts of suspicious authentication activity.
+- **Expand Attack Scenarios:** Extend the lab to simulate a broader attack chain, including reconnaissance, brute force, privilege escalation, and persistence.
+- **Add Linux Attack Detection:** Introduce a Linux victim machine and implement SSH brute-force detection to expand monitoring capabilities.
